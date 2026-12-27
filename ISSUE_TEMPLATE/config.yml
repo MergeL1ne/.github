@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: MergeL1ne Website
+    url: https://mergel1ne.com
+    about: Studio overview, services, and contact options.
+  - name: Telegram Bot (@MergeL1neBOT)
+    url: https://t.me/MergeL1neBOT
+    about: Direct contact and project inquiries.
